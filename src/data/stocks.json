@@ -1,0 +1,134 @@
+[
+  {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "sector": "Technology",
+    "marketCapB": 2950,
+    "pe": 30.2,
+    "beta": 1.11,
+    "dividendYield": 0.53,
+    "description": "Consumer electronics, software, and services ecosystem leader.",
+    "prices": [
+      { "date": "2025-01-02", "open": 185, "high": 189, "low": 183, "close": 188, "volume": 60200000 },
+      { "date": "2025-01-03", "open": 188, "high": 190, "low": 186, "close": 187, "volume": 52400000 },
+      { "date": "2025-01-06", "open": 187, "high": 191, "low": 185, "close": 190, "volume": 49000000 },
+      { "date": "2025-01-07", "open": 190, "high": 193, "low": 189, "close": 192, "volume": 46800000 },
+      { "date": "2025-01-08", "open": 192, "high": 194, "low": 191, "close": 193, "volume": 44600000 },
+      { "date": "2025-01-09", "open": 193, "high": 196, "low": 192, "close": 195, "volume": 47200000 },
+      { "date": "2025-01-10", "open": 195, "high": 197, "low": 194, "close": 196, "volume": 43000000 },
+      { "date": "2025-01-13", "open": 196, "high": 198, "low": 193, "close": 194, "volume": 51200000 },
+      { "date": "2025-01-14", "open": 194, "high": 197, "low": 192, "close": 196, "volume": 48800000 },
+      { "date": "2025-01-15", "open": 196, "high": 199, "low": 195, "close": 198, "volume": 49600000 },
+      { "date": "2025-01-16", "open": 198, "high": 201, "low": 197, "close": 200, "volume": 52000000 },
+      { "date": "2025-01-17", "open": 200, "high": 202, "low": 198, "close": 201, "volume": 48400000 }
+    ],
+    "financials": [
+      { "year": "2022", "revenue": 394.3, "ebitda": 130.5, "netIncome": 99.8, "freeCashFlow": 111.4, "eps": 6.11 },
+      { "year": "2023", "revenue": 383.3, "ebitda": 125.8, "netIncome": 97.0, "freeCashFlow": 99.6, "eps": 6.16 },
+      { "year": "2024", "revenue": 401.2, "ebitda": 136.1, "netIncome": 102.4, "freeCashFlow": 116.9, "eps": 6.58 }
+    ],
+    "technicals": [
+      { "date": "2025-01-14", "sma20": 191.2, "sma50": 187.5, "rsi": 58 },
+      { "date": "2025-01-15", "sma20": 192.0, "sma50": 188.1, "rsi": 61 },
+      { "date": "2025-01-16", "sma20": 192.8, "sma50": 188.7, "rsi": 63 },
+      { "date": "2025-01-17", "sma20": 193.4, "sma50": 189.2, "rsi": 62 }
+    ],
+    "future": [
+      { "date": "2025-01-20", "projectedPrice": 202, "confidence": 0.71 },
+      { "date": "2025-01-21", "projectedPrice": 203, "confidence": 0.7 },
+      { "date": "2025-01-22", "projectedPrice": 204, "confidence": 0.68 }
+    ],
+    "earnings": [
+      { "date": "2025-02-01", "estimate": 1.95 },
+      { "date": "2025-05-03", "estimate": 2.1 }
+    ]
+  },
+  {
+    "ticker": "MSFT",
+    "name": "Microsoft Corp.",
+    "sector": "Technology",
+    "marketCapB": 3200,
+    "pe": 35.5,
+    "beta": 0.93,
+    "dividendYield": 0.71,
+    "description": "Cloud-first productivity and enterprise software compounder.",
+    "prices": [
+      { "date": "2025-01-02", "open": 402, "high": 406, "low": 398, "close": 404, "volume": 25200000 },
+      { "date": "2025-01-03", "open": 404, "high": 407, "low": 401, "close": 403, "volume": 22000000 },
+      { "date": "2025-01-06", "open": 403, "high": 410, "low": 402, "close": 409, "volume": 21400000 },
+      { "date": "2025-01-07", "open": 409, "high": 414, "low": 407, "close": 412, "volume": 20900000 },
+      { "date": "2025-01-08", "open": 412, "high": 416, "low": 410, "close": 415, "volume": 20600000 },
+      { "date": "2025-01-09", "open": 415, "high": 418, "low": 412, "close": 417, "volume": 20300000 },
+      { "date": "2025-01-10", "open": 417, "high": 421, "low": 415, "close": 420, "volume": 19000000 },
+      { "date": "2025-01-13", "open": 420, "high": 423, "low": 416, "close": 418, "volume": 20800000 },
+      { "date": "2025-01-14", "open": 418, "high": 425, "low": 417, "close": 424, "volume": 22000000 },
+      { "date": "2025-01-15", "open": 424, "high": 428, "low": 421, "close": 427, "volume": 22600000 },
+      { "date": "2025-01-16", "open": 427, "high": 431, "low": 425, "close": 430, "volume": 23000000 },
+      { "date": "2025-01-17", "open": 430, "high": 432, "low": 427, "close": 431, "volume": 22100000 }
+    ],
+    "financials": [
+      { "year": "2022", "revenue": 198.3, "ebitda": 97.5, "netIncome": 72.7, "freeCashFlow": 65.1, "eps": 9.7 },
+      { "year": "2023", "revenue": 211.9, "ebitda": 103.5, "netIncome": 79.0, "freeCashFlow": 69.6, "eps": 10.3 },
+      { "year": "2024", "revenue": 233.4, "ebitda": 114.2, "netIncome": 88.1, "freeCashFlow": 78.8, "eps": 11.2 }
+    ],
+    "technicals": [
+      { "date": "2025-01-14", "sma20": 414.3, "sma50": 407.6, "rsi": 57 },
+      { "date": "2025-01-15", "sma20": 415.8, "sma50": 408.4, "rsi": 60 },
+      { "date": "2025-01-16", "sma20": 417.2, "sma50": 409.3, "rsi": 62 },
+      { "date": "2025-01-17", "sma20": 418.4, "sma50": 410.1, "rsi": 61 }
+    ],
+    "future": [
+      { "date": "2025-01-20", "projectedPrice": 433, "confidence": 0.7 },
+      { "date": "2025-01-21", "projectedPrice": 435, "confidence": 0.68 },
+      { "date": "2025-01-22", "projectedPrice": 438, "confidence": 0.66 }
+    ],
+    "earnings": [
+      { "date": "2025-01-29", "estimate": 2.76 },
+      { "date": "2025-04-30", "estimate": 2.91 }
+    ]
+  },
+  {
+    "ticker": "NVDA",
+    "name": "NVIDIA Corp.",
+    "sector": "Semiconductors",
+    "marketCapB": 2400,
+    "pe": 49.8,
+    "beta": 1.72,
+    "dividendYield": 0.03,
+    "description": "Accelerated computing platform for AI, gaming, and data centers.",
+    "prices": [
+      { "date": "2025-01-02", "open": 530, "high": 544, "low": 527, "close": 540, "volume": 45200000 },
+      { "date": "2025-01-03", "open": 540, "high": 546, "low": 534, "close": 537, "volume": 39800000 },
+      { "date": "2025-01-06", "open": 537, "high": 551, "low": 536, "close": 549, "volume": 41200000 },
+      { "date": "2025-01-07", "open": 549, "high": 558, "low": 546, "close": 554, "volume": 40100000 },
+      { "date": "2025-01-08", "open": 554, "high": 562, "low": 552, "close": 560, "volume": 42300000 },
+      { "date": "2025-01-09", "open": 560, "high": 568, "low": 558, "close": 565, "volume": 43600000 },
+      { "date": "2025-01-10", "open": 565, "high": 570, "low": 560, "close": 562, "volume": 44400000 },
+      { "date": "2025-01-13", "open": 562, "high": 571, "low": 558, "close": 568, "volume": 45900000 },
+      { "date": "2025-01-14", "open": 568, "high": 576, "low": 565, "close": 573, "volume": 47100000 },
+      { "date": "2025-01-15", "open": 573, "high": 582, "low": 570, "close": 579, "volume": 48600000 },
+      { "date": "2025-01-16", "open": 579, "high": 588, "low": 576, "close": 585, "volume": 50100000 },
+      { "date": "2025-01-17", "open": 585, "high": 592, "low": 581, "close": 589, "volume": 50700000 }
+    ],
+    "financials": [
+      { "year": "2022", "revenue": 26.9, "ebitda": 10.0, "netIncome": 4.4, "freeCashFlow": 8.1, "eps": 1.74 },
+      { "year": "2023", "revenue": 60.9, "ebitda": 34.8, "netIncome": 29.8, "freeCashFlow": 27.0, "eps": 11.93 },
+      { "year": "2024", "revenue": 98.7, "ebitda": 58.2, "netIncome": 48.4, "freeCashFlow": 45.3, "eps": 19.37 }
+    ],
+    "technicals": [
+      { "date": "2025-01-14", "sma20": 560.8, "sma50": 544.1, "rsi": 64 },
+      { "date": "2025-01-15", "sma20": 563.2, "sma50": 546.0, "rsi": 66 },
+      { "date": "2025-01-16", "sma20": 565.9, "sma50": 548.4, "rsi": 67 },
+      { "date": "2025-01-17", "sma20": 568.5, "sma50": 550.9, "rsi": 68 }
+    ],
+    "future": [
+      { "date": "2025-01-20", "projectedPrice": 593, "confidence": 0.69 },
+      { "date": "2025-01-21", "projectedPrice": 596, "confidence": 0.67 },
+      { "date": "2025-01-22", "projectedPrice": 600, "confidence": 0.65 }
+    ],
+    "earnings": [
+      { "date": "2025-02-14", "estimate": 5.39 },
+      { "date": "2025-05-17", "estimate": 5.88 }
+    ]
+  }
+]
