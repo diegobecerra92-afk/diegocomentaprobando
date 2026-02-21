@@ -1,0 +1,87 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  background: radial-gradient(circle at top, #13253f 0%, #090f18 50%, #05070b 100%);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; color: #e6eef7; }
+
+.app-shell { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+.sidebar {
+  background: linear-gradient(180deg, #0e1828 0%, #09111d 100%);
+  border-right: 1px solid #1d3047;
+  padding: 1rem;
+}
+.logo { font-weight: 800; letter-spacing: 0.16em; color: #6fd3ff; margin-bottom: 1rem; }
+.section-title { color: #8fa4bc; font-size: 0.8rem; margin: 1rem 0 0.5rem; text-transform: uppercase; }
+.ticker-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.ticker-item {
+  display: flex; justify-content: space-between; width: 100%; padding: 0.7rem;
+  background: #111d30; border: 1px solid #24374f; border-radius: 10px; color: inherit;
+  cursor: pointer; transition: 180ms ease;
+}
+.ticker-item:hover, .ticker-item.active { transform: translateY(-2px); border-color: #43a8ff; background: #12243b; }
+.ticker-item span { display: block; font-size: 0.75rem; color: #8fa4bc; }
+.up { color: #00c08b; }
+.down { color: #ff5b7e; }
+
+.watchlist-wrap { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
+.pill { padding: 0.3rem 0.6rem; background: #16304d; border: 1px solid #294b70; border-radius: 999px; cursor: pointer; font-size: 0.8rem; }
+select, button { font: inherit; }
+select {
+  width: 100%; background: #101c2d; color: #d2dfef; border: 1px solid #2a3f5a; border-radius: 8px;
+  padding: 0.4rem;
+}
+
+.dashboard { padding: 1rem; }
+.glass { background: rgba(12, 21, 34, 0.65); backdrop-filter: blur(8px); border: 1px solid #22354f; border-radius: 14px; }
+.topbar {
+  display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: 1rem 1.2rem;
+}
+.topbar h1 { margin: 0; font-size: 1.3rem; }
+.topbar h1 span { color: #5ec9ff; font-size: 1rem; }
+.topbar p { margin: 0.4rem 0 0; color: #8fa4bc; }
+.price-box { display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; }
+.price-box button { background: #123355; border: 1px solid #2d5f8c; color: #d7e8f9; padding: 0.4rem 0.7rem; border-radius: 8px; }
+
+.tab-row { display: flex; gap: 0.5rem; margin: 0.9rem 0; }
+.tab-row button {
+  border: 1px solid #2b3f5b; background: #101b2b; color: #9eb4cc; padding: 0.45rem 0.8rem;
+  border-radius: 8px; text-transform: capitalize;
+}
+.tab-row button.active { background: #173455; color: #dff0ff; border-color: #3f7bb1; }
+
+.grid-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+.panel { background: #0e1828cc; border: 1px solid #24364f; border-radius: 12px; padding: 0.9rem; }
+.chart-panel { grid-column: span 2; }
+.panel-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; }
+.panel-header h3 { margin: 0; font-size: 0.95rem; color: #cfe0f1; }
+.candlestick-svg { width: 100%; height: 320px; background: #081321; border-radius: 10px; }
+.compare-controls { display: flex; flex-wrap: wrap; gap: 0.7rem; font-size: 0.85rem; margin-bottom: 0.6rem; color: #9ab0c7; }
+
+.events { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+.events li { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 0.4rem; align-items: center; color: #bdd0e7; }
+.events button { background: transparent; border: 1px solid #345070; color: #9db8d5; border-radius: 7px; padding: 0.2rem 0.5rem; }
+.mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }
+.stat-tile { background: #101f32; border: 1px solid #284264; border-radius: 8px; padding: 0.8rem; }
+.stat-tile span { color: #92abc4; font-size: 0.8rem; }
+.stat-tile strong { display: block; font-size: 1.2rem; margin-top: 0.3rem; }
+.total { margin: 0.7rem 0; color: #7ce0b8; }
+
+.slide-up { animation: slideUp 320ms ease; }
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1180px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar { border-right: none; border-bottom: 1px solid #1d3047; }
+}
+@media (max-width: 880px) {
+  .grid-layout { grid-template-columns: 1fr; }
+  .chart-panel { grid-column: span 1; }
+  .topbar { flex-direction: column; align-items: flex-start; }
+  .price-box { align-items: flex-start; }
+}
